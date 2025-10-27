@@ -8,7 +8,7 @@ public class MainController {
 	
 	@RequestMapping("/home")
 	public String home() {
-		System.out.println("This is home page");
+		System.out.println("This is home page...");
 		return "home";
 	}
 
